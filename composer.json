@@ -1,0 +1,13 @@
+{
+"name": "iline/text-filter",
+"description": "Пакет для фильтрации текста",
+"type": "library",
+"require": {
+"php": "^8.1"
+},
+"autoload": {
+"psr-4": {
+"TextFilter\\": "src/"
+}
+}
+}
